@@ -1,0 +1,270 @@
+body{
+    background-color: #0f172a;
+    color: #e2e8f0;
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;    
+}
+
+a{
+    white-space-collapse: break-spaces-;
+    color: inherit;
+}
+
+nav{
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px;
+    background-color: #1e293b;
+    margin-top: -8px;
+    margin-left: -6px;
+    margin-right: -6px;
+    margin-bottom: -20px;
+}
+
+
+ .logo{
+    margin-left: -580px;
+    font-weight: 25px;
+    font-size: 1.5rem;
+    color: white;    
+   }
+
+
+ .nav_ul{
+   display: flex;
+   list-style: none;
+   gap: 50px;
+   margin-right: 15px;
+   text-decoration: none;
+   border: transparent;
+}
+
+
+ .nav_ul_li-hover{
+    color: white;
+    text-decoration: none;
+    text-overflow: clip;
+    border-width: 2px; 
+    font-size: 1rem;     
+}
+
+
+ a{
+   text-decoration: none;
+}
+
+ .hero{
+    font-size: 30px;
+    margin-top: 50px;
+    color: cyan;
+    margin-left: 80px;
+    height: 400px;
+}
+
+
+ .p{
+    color: white;
+    font-size: 20px;
+    margin-top: -10px;
+}
+
+
+ .btn{
+    background-color: coral;
+    font-size: 20px;
+    height: 50px;
+    border-radius: 14px;  
+}
+
+
+  .deshbord_overviw{
+    margin-top: 20px;
+    text-align: center;
+    background-color: #1e293b;
+    padding: 40px;
+    gap: 2px;
+    font-size: 30px; 
+    height: 800px;  
+}
+
+
+  .h{
+  color: aqua;
+}
+
+
+ .cardsection {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);   /* 1 line me 4 card */
+   gap: 30px;
+   justify-content: space-between;
+}
+
+  .card{
+    height: 250px;
+    width: 250px;
+    background-color: #0f172a;
+    font-size: 15px;
+    justify-content: space-between;
+    border-width: 5px;
+    border-radius: 25px;
+    border-color: black;
+}
+
+  
+ .advanced{
+    text-align: center;
+    gap: 2px;
+    font-size: 30px;
+    background-color: #1e293b;
+    margin-top: -42px;
+    height: 650px; 
+}
+
+ .cardsection_tw {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);   /* 1 line me 4 card */
+    gap: 20px;
+}
+
+ .card_two{
+    height: 70px;  
+    background-color: #0f172a;
+    font-size: 15px;
+    gap: 30px;
+    justify-content: space-between;
+    border-radius: 20px;    
+}
+
+ .h_two{
+    color: aqua;
+}
+
+
+ .reports{
+    text-align: center;
+    background-color: rgb(72, 152, 165);
+    padding: 40px;
+    gap: 2px;
+    font-size: 30px;   
+}
+
+
+ .in{
+    color: aqua;
+    margin-top: -10px;
+}
+
+ .reports_section{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   /* 1 line me 4 card */
+    gap: 20px;
+}
+
+ .report{
+    height: 250px;
+    width: 250px;
+    background-color: #0f172a;
+    font-size: 15px;
+    gap: 30px;
+    justify-content: space-between;
+    border-radius: 25px;
+}
+
+ .contact{
+    height: 600px;
+}
+
+ .i{
+    text-align: center;
+    color: aqua;
+    font-size: 50px;
+}
+ .inp{
+    width: 490px;
+    height: 35px;
+    font-size: 30px;
+    margin-left: 5px;
+    font-family: initial;
+    background-color:  slategray;
+    font-style: italic;
+    color: red;  
+}
+
+ .tex{
+    width: 490px;
+    font-size: 20px;
+    margin-left: 5px;
+    background-color: slategray;
+    font-family: initial;
+    color: white;
+}
+
+
+ .send{
+    width: 400px;
+    height: 60px;
+    background-color: coral;
+    font-size: 20px;
+    border-radius: 15px;
+    margin-left: 40px;
+}
+
+
+ .contact_in{
+    float: right;
+    color: white;
+    font-size: 12px;
+}
+
+
+ .of{
+    background-color: slategrey;
+    height: 70px;
+    width: 608px;
+    font-size: 26px;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:-20px;
+    margin-right: 10px;
+}
+
+
+ .last{
+    color: white;
+    font-size: 40px;
+    margin-top: 90px;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -500px;
+}
+
+
+ .las{
+    font-size: 40px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 20px;
+}
+
+ .h-d{
+    font-size: 30px;
+    color: aquamarine;
+}
+ .border{
+    border: 2px solid transparent;
+ }
+  .border:hover{
+    border: 2px solid white; 
+  }
+  i{
+    font-size: 27px;
+  }

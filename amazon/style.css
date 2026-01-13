@@ -1,0 +1,271 @@
+*{
+    height: 90%;
+    width: 100%;
+    margin: 0px;
+}
+
+.nav_bar{
+    height: 90px;
+    background-color:  #222f3d;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.nav_logo{
+    height: 50px;
+    width: 100px;
+}
+
+.logo{
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+    margin-top: 15px;
+    margin-left: 8px;
+}
+
+
+
+/**box 2**/
+.nav_add{
+    height: 20px;
+    width: 80px;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+.add_icon{
+    display: flex;
+}
+
+.first_add{
+    font-size: .85rem;
+}
+
+.sec_add{
+    font-size: 1rem;
+}
+
+/**input box 3**/
+.input_box{
+    height: 100%;
+    width: 590px;
+    color: black;
+    margin-top: 20px;
+    display: flex;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.all{
+    width:45px;
+    height: 40px;
+    margin-top: 2px;
+    background-color: white;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+input{
+    height: 36px;
+    border-bottom-right-radius: 0px;
+    border: none;
+    margin-top: 3px;
+}
+
+.asp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.search_icon{
+     width: 45px;
+    height: 40px;
+    background-color: darkgoldenrod;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    cursor: pointer;
+    margin-top: 2px;
+}
+
+/***hello sing box**/
+.hello{
+    height: 20px;
+    width: 200px;
+    margin-top: 15px;
+    margin-left: 60px;
+}
+
+.sing{
+    font-size: .80rem;
+}
+
+.Acc{
+    font-size: 1.rem;
+}
+
+.in{
+    display: flex;
+}
+
+.list{
+    background-color:  #222f3d;
+    color: white;
+    border: none;
+    width: 110px;
+}
+
+nav_add{
+    height: 20px;
+    width: 80px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+/**returs**/
+
+.return{
+    height: 20px;
+    width: 80px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.first_ret{
+    display: flex;
+}
+
+.first_add{
+    font-size: .85rem;
+}
+
+.sec_rat{
+    font-size: 1rem;
+}
+
+/** cart section**/
+
+.cart{
+    height: 20px;
+    width: 80px;
+    margin-top: 30px;
+    margin-left: 40px;
+    display: flex;
+}
+.cart_icon{
+    size: 40px;
+}
+.sec_cart{
+    font-size: .85rem;
+}
+
+/**hero section box**/
+.hero{
+    background-image: url(amazon.jpg);
+    background-size: cover;
+    height: 300px;
+}
+
+.p{
+    height: 20px;
+    width: 900px;
+    display: flex;
+    margin-left: 200px;
+    text-decoration: none;
+    
+
+}
+
+.text{
+    margin-top: 13px;
+    margin-left: 0px;
+    text-decoration: none;
+}
+
+.hero_section{
+    background-color: #467796;
+    height: 900px;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);   /* 1 line me 4 card **/
+   justify-content:space-between;
+   margin-top: 30px;
+}
+
+.first_box{
+    height: 350px;
+    width: 270px;
+    background-color: #F6F5F1;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+.photo{
+    height: 250px;
+    width: 230px;
+    margin-top: 30px;
+    margin-left: 20px;
+    display: grid;
+    justify-content: space-between;
+} 
+
+.see{
+    font-size: 1.30rem;
+    color: blue;
+    margin-left: 20px;
+    font-family: sans-serif;
+
+}
+
+.buy{
+    font-size: 1rem;
+    background-color: #F35D5D;
+    color: black;
+    height: 27px;
+    width: 80px;
+    margin-left: 45px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+
+}
+.asmi{
+    font-size: 1.20rem;
+     margin-bottom: -300px;
+    margin-left: 10px;
+}
+
+.foot{
+    background-color: #37475a;
+    color: black;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}
+
+.foot_panle{
+    background-color: #222f3d;
+    color: white;
+    height: 400px;
+    display: flex;
+}
+
+.get{
+    margin-top: 10px;
+    font-size: 1.50rem;
+    color: #4565B1;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+ ul a {
+    margin-top: -290px;
+    display: block;
+    font-size: 1rem;
+    color: dddddd;
+
+}

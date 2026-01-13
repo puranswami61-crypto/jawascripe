@@ -1,0 +1,1249 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    height: 20vh;
+    width: 100%;
+    background-color: #E8E8E8;
+    
+}
+
+.logo{
+    height: 20vh;
+    width: 200px;
+    background-color:;
+    margin-left: 170px;
+}
+
+.logo img{
+    height: 20vh;
+    width: 230px;
+}
+
+hr{
+    background-color: black;
+    height: 1px;
+    width: 100%;
+}
+.navbar{
+    height: 6vh;
+    width: 100%;
+    background-color: #CAC6C6;
+    
+}
+.navbar ul{
+    display: flex;
+    font-size: 1.20rem;
+    margin-left: 300px;
+    gap: 60px;
+
+}
+ 
+.navbar ul li{
+    list-style: none;
+    margin-top: 10px;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+.image-box{
+    height: 50vh;
+    width: 170vh;
+    margin-top: 50px;
+    margin-left: 150px;
+}
+
+.image-box img{
+    width: 170vh;
+    height: 66vh;
+    border-radius: 10px;
+}
+
+.img img{ 
+    height: 43vh;
+    width: 78vh;
+    position: absolute;
+    top: 41%;
+    left: 14%;
+}
+
+.content-box{
+    height: 43vh;
+    width: 78vh;
+    background-color: #1D1C1C;
+    color: white;
+    position: absolute;
+    top: 41%;
+    left: 50%;
+    max-width: 78vh;
+    line-height: 25px;
+    border-radius: 7px;
+}
+
+.content-box h1{
+    margin-top: 30px;
+    margin-left: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.content-box p{
+    margin-top: 20px;
+    margin-left: 28px;
+    color: #959393;
+}
+
+.slide-box{
+    height: 4vh;
+    width: 12vh;
+    position: absolute;
+    top: 86%;
+    left: 81%;
+}
+
+.slide-box img{
+    height: 4vh;
+    width: 12vh;
+}
+
+
+/**section box **/
+.honda-box{
+    height: 15vh;
+    width: 173vh;
+    margin-top: 160px;
+    margin-left: 140px;
+    display: flex;
+    gap: 30px;
+}
+
+.honda-box .box-one{
+    height: 16vh;
+    width: 55vh;
+    background-color: #595858;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.honda-box .box-one h1{
+    margin-top: 55px;
+    margin-left: 38vh;
+    font-family: cursive;
+    color: #E8E8E8;
+}
+
+.honda-box .box-two{
+    height: 16vh;
+    width: 55vh;
+    background-color: #595858;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 15px;
+    gap: 20px;
+}
+
+.honda-box .box-two h1{
+    margin-top: 30px;
+    margin-left: 29vh;
+    color: #E8E8E8;
+    font-size: 2rem;
+    
+}
+
+.honda-box .box-two span{
+    color: #E8E8E8;
+    margin-left: 22vh;
+    font-size: 2.10rem;
+}
+.honda-box .box-three{
+    height: 16vh;
+    width: 55vh;
+    background-color: #595858;
+    color: white;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.honda-box .box-three h1{
+    margin-top: 30px;
+    margin-left: 29vh;
+    color: #E8E8E8;
+    font-size: 2rem;
+}
+
+.honda-box .box-three span{
+    color: #E8E8E8;
+    margin-left: 32vh;
+    font-size: 2.50rem;
+}
+.hondacontent-box{
+    height: 50vh;
+    width: 173vh;
+    margin-left: 140px;
+    margin-top: 40px;
+    gap: 30px;
+    display: flex;
+}
+
+.hondacontent-box .content-one{
+    height: 50vh;
+    width: 55vh;
+    background-color: #E8E8E8;
+}
+
+.content-one p{
+max-width: 55vh;
+line-height: 4vh;
+}
+
+.hondacontent-box .content-two{
+    height: 50vh;
+    width: 55vh;
+    background-color: #E8E8E8;
+}
+
+.content-two p{
+   max-width: 55vh;
+   line-height: 4vh; 
+}
+
+
+.hondacontent-box .content-three{
+    height: 50vh;
+    width: 55vh;
+    background-color: #E8E8E8;
+}
+
+.content-three p{
+max-width: 55vh;
+line-height: 4vh;
+}
+
+.foot{
+    height: 10vh;
+    width: 173vh;
+    background-color: #1D1C1C;
+    margin-left: 140px;
+    margin-top: 10vh;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.foot-panel{
+    height: 20vh;
+    width: 100%;
+}
+
+
+/** contact box **/
+
+.contact{
+    height: 97vh;
+    width: 160vh;
+    margin-top: 50px;
+    margin-left: 27vh;
+    border-radius: 10px;
+    background-color: #E8E8E8;
+}
+
+.contact .cont{
+    height: 12vh;
+    width: 144vh;
+    background-color: #1D1C1C;
+    position: absolute;
+    top: 45%;
+    left: 16%;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+
+.cont p{
+    color: #E8E8E8;
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+    left: 81%;
+    gap: 20px;
+}
+
+.imformation{
+    height: 50vh;
+    width:60vh;
+    position: absolute;
+    top: 62%;
+    left: 16%;
+
+}
+
+.imformation .mr{
+    font-size: 1.40rem;
+}
+
+.imformation .rulaniya{
+    font-size: 1.70rem;
+    font-family: sans-serif;
+    margin-top: 16px;
+}
+
+ .imformation .imfoone{
+    height: 7vh;
+    width: 45vh;
+    display: flex;
+}
+
+.imfoone .fa-solid{
+    margin-top: 26px;
+    margin-left: 30px;
+    font-size:.80rem;
+}
+
+.imfoone .near{
+    margin-top: 24px;
+    margin-left: 1vh;
+}
+
+.imformation .imfotwo{
+    height: 5vh;
+    width: 30vh;
+    display: flex;
+}
+
+.imfotwo .fa-solid{
+    margin-top: 10px;
+    margin-left: 30px;
+    font-size: .80rem;
+}
+
+.imfotwo .kuch{
+    margin-top: 7px;
+    margin-left: 1vh;
+}
+
+
+.imformation .imfothree{
+    height: 5vh;
+    width: 30vh;
+    display: flex;
+}
+
+.imfothree .fa-solid{
+    margin-top: 8px;
+    margin-left: 30px;
+    font-size: .80rem;
+}
+
+.imfothree .kuch{
+    margin-top: 5px;
+    margin-left: 1vh;
+}
+
+.imformation .imfofor{
+    height: 5vh;
+    width: 30vh;
+    display: flex;
+}
+
+.imfofor .fa-solid{
+    margin-top: 5px;
+    margin-left: 30px;
+    font-size: .80rem;
+}
+
+.imfofor .kuch{
+    margin-top: 3px;
+    margin-left: 1vh;
+}
+
+.imformation .imfofive{
+    height: 5vh;
+    width: 50vh;
+    display: flex;
+}
+
+.imfofive .fa-solid{
+    margin-top: 3px;
+    margin-left: 30px;
+    font-size: .80rem;
+}
+
+.imfofive .kuch{
+    margin-left: 1vh;
+}
+
+/**input imfobox **/
+
+.imfobox{
+    height: 60vh;
+    width: 60vh;
+    border: 2px solid;
+    border-color: #595858;
+    float: right;
+    border-radius: 10px;
+    margin-top: 190px;
+    margin-right: 50px;
+}
+
+.imfobox .boxone{
+    display: flex;
+    height: 7vh;
+    width: 55vh;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+
+.boxone .name{
+    margin-top: 11px;
+    border-color: aqua;
+}
+
+.boxone .inp{
+    margin-left: 50px;
+    height: 5vh;
+    width: 40vh;
+}
+
+.imfobox .boxtwo{
+    display: flex;
+    height: 7vh;
+    width: 55vh;
+    margin-left: 20px;
+    margin-top: px;
+}
+
+.boxtwo .name{
+    margin-top: 10px;
+    border-color: aqua;
+}
+
+.boxtwo .inp{
+    margin-left: 20px;
+    height: 5vh;
+    width: 40vh;
+}
+
+.imfobox .boxthree{
+    display: flex;
+    height: 7vh;
+    width: 55vh;
+    margin-left: 48px;
+    margin-top: px;
+}
+
+.boxthree .name{
+    margin-top: 11px;
+    margin-left: -15px;
+    
+}
+
+.boxthree  .inp{
+    margin-left: 30px;
+    height: 5vh;
+    width: 40vh;
+}
+
+.mes{
+    height: 21vh;
+    width: 50vh;
+    margin-left: 29px;
+    margin-top: 20px;
+}
+
+.mes .boxfor .inp{
+    height: 19vh;
+    width: 49vh;
+}
+
+
+.mes .bu{
+    float: right;
+    height: 30px;
+    width: 60px;
+}
+
+/*** feed back box ***/
+
+.feedback{
+    height: 80vh;
+    width: 160vh;
+    margin-top: 50px;
+    margin-left: 29vh;
+    border-radius: 10px;
+    background-color: #E8E8E8;
+}
+
+.feedback .feed{
+    height: 11vh;
+    width: 144vh;
+    background-color: #1D1C1C;
+    position: absolute;
+    top: 45%;
+    left: 17%;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+
+.feed p{
+    color: #E8E8E8;
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+    left: 61%;
+}
+
+ .feedback .bac{
+    height: 5vh;
+    width: 22vh;
+    position: absolute;
+    top: 63%;
+    left: 17%;
+}
+
+.bac p{
+    font-size: 2rem;
+}
+
+
+.feedback-form{
+    height: 5vh;
+    width: 144vh;
+    background-color: #385CEE;
+    position: absolute;
+    top: 69%;
+    left: 17%;
+
+}
+
+.feedback-form h3{
+display: flex;
+justify-content: center;
+align-items: center;
+color: aliceblue;
+font-size: 1.70rem;
+}
+
+.feedback .form-box{
+    height: 35vh;
+    width: 144vh;
+    position: absolute;
+    top: 74%;
+    left: 17%;
+    border: 4px solid;
+    border-color: #385CEE;
+    box-sizing: border-box;
+}
+
+
+.form-box .form-boxone{
+    display: flex;
+    height: 4vh;
+    width: 90vh;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.form-boxone .name{
+    margin-top: 5px;
+    border-color: aqua;
+}
+
+.form-boxone .inp{
+    margin-left: 35px;
+    height: 4vh;
+    width: 76vh;
+}
+
+
+.form-box .form-boxtwo{
+    display: flex;
+    height: 4vh;
+    width: 90vh;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.form-boxtwo .name{
+    margin-top: 5px;
+    border-color: aqua;
+}
+
+.form-boxtwo .inp{
+    margin-left: 20px;
+    height: 4vh;
+    width: 76vh;
+}
+
+
+.form-box .form-boxthree{
+    display: flex;
+    height: 4vh;
+    width: 90vh;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.form-boxthree .name{
+    margin-top: 5px;
+    border-color: aqua;
+}
+
+.form-boxthree .inp{
+    margin-left: 20px;
+    height: 4vh;
+    width: 76vh;
+}
+
+
+.form-box .form-boxfor{
+    display: flex;
+    height: 4vh;
+    width: 90vh;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.form-boxfor .name{
+    margin-top: 15px;
+    border-color: aqua;
+}
+
+.form-boxfor .inp{
+    margin-left: 30px;
+    height: 7vh;
+    width: 35vh;
+}
+
+.form-box .btn{
+    height: 5vh;
+    width: 15vh;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+
+/*** upcomping modal ***/
+
+.upcoming{
+    height: 97vh;
+    width: 160vh;
+    margin-top: 50px;
+    margin-left: 27vh;
+    border-radius: 10px;
+    background-color: #E8E8E8;
+}
+
+.upcoming .modal{
+    height: 12vh;
+    width: 144vh;
+    background-color: #1D1C1C;
+    position: absolute;
+    top: 45%;
+    left: 16%;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+
+.modal p{
+    color: #E8E8E8;
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+    left: 75%;
+    gap: 20px;
+}
+
+.modalbox-one{
+    height: 4vh;
+    width: 30vh;
+    position: absolute;
+    top: 63%;
+    left: 16%;
+}
+
+.modalbox-two{
+    height: 4vh;
+    width: 30vh;
+    position: absolute;
+    top: 68%;
+    left: 17%;
+}
+
+.modalbox-three{
+    height: 4vh;
+    width: 30vh;
+    position: absolute;
+    top: 72%;
+    left: 17%;
+}
+
+.modalbox-for{
+    height: 4vh;
+    width: 30vh;
+    position: absolute;
+    top: 76%;
+    left: 17%;
+}
+
+.modalbox-five{
+    height: 4vh;
+    width: 30vh;
+    position: absolute;
+    top: 80%;
+    left: 17%;
+}
+
+
+.imgbox{
+    height: 57vh;
+    width: 105vh;
+    position: absolute;
+    top: 68%;
+    left: 30%;
+
+}
+
+.imgbox img{
+    height: 57vh;
+    width: 105vh;
+}
+
+.feedtwo{
+    height: 10vh;
+    width: 162vh;
+    background-color: #1D1C1C;
+    margin-left: 180px;
+    margin-top: 10vh;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.feed-panel{
+    height: 20vh;
+    width: 100%;
+}
+
+/*** two weelars bick **/
+
+.twowheelers{
+    height: 120vh;
+    width: 159vh;
+    margin-top: 50px;
+    margin-left: 27vh;
+    border-radius: 10px;
+    background-color: #E8E8E8;
+}
+
+.twowheelers .bick{
+    height: 12vh;
+    width: 144vh;
+    background-color: #1D1C1C;
+    position: absolute;
+    top: 45%;
+    left: 16%;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+
+.bick p{
+    color: #E8E8E8;
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+    left: 81%;
+    gap: 20px;
+}
+
+.bickbox-one{
+    height: 4vh;
+    width: 35vh;
+    position: absolute;
+    top: 63%;
+    left: 16%;
+    font-size: 1.20rem;
+}
+
+.bickbox-two{
+    height: 5vh;
+    width: 35vh;
+    position: absolute;
+    top: 70%;
+    left: 17%;
+}
+
+.bickbox-two img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-three{
+    height: 5vh;
+    width: 35vh;
+    position: absolute;
+    top: 78%;
+    left: 17%;
+}
+
+.bickbox-three img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-for{
+    height: 5vh;
+    width: 35vh;
+    position: absolute;
+    top: 86%;
+    left: 17%;
+}
+
+.bickbox-for img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-five{
+    height: 5vh;
+    width: 35vh;
+    position: absolute;
+    top: 94%;
+    left: 17%;
+}
+
+.bickbox-five img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-six{
+    height: 5vh;
+    width: 35vh;
+    position: absolute;
+    top: 102%;
+    left: 17%;
+}
+
+.bickbox-six img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-sevin{
+    height: 5vh;
+    width: 35vh;
+    position: absolute;
+    top: 110%;
+    left: 17%;
+}
+
+.bickbox-sevin img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-eight{
+    height: 5vh;
+    width: 20vh;
+    position: absolute;
+    top: 118%;
+    left: 17%;
+}
+
+.bickbox-eight img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-nine{
+    height: 5vh;
+    width: 20vh;
+    position: absolute;
+    top: 126%;
+    left: 17%;
+}
+
+.bickbox-nine img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-ten{
+    height: 5vh;
+    width: 20vh;
+    position: absolute;
+    top: 134%;
+    left: 17%;
+}
+
+.bickbox-ten img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickbox-elevin{
+    height: 5vh;
+    width: 20vh;
+    position: absolute;
+    top: 142%;
+    left: 17%;
+}
+
+.bickbox-elevin img{
+    height: 6vh;
+    width: 41vh;
+}
+
+.bickright-box{
+    height: 84vh;
+    width: 98vh;
+    float: right;
+    position: absolute;
+    top: 67%;
+    left: 37%;
+}
+
+.bickright-box img{
+    height: 84vh;
+    width: 98vh;
+}
+
+/*** Service center box **/
+
+.servicebox{
+    height: 170vh;
+    width: 159vh;
+    margin-top: 50px;
+    margin-left: 27vh;
+    border-radius: 10px;
+    background-color: #E8E8E8;
+}
+
+.servicebox .center{
+    height: 12vh;
+    width: 144vh;
+    background-color: #1D1C1C;
+    position: absolute;
+    top: 45%;
+    left: 16%;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+
+.center p{
+    color: #E8E8E8;
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+    left: 79%;
+}
+
+.servicecontent{
+    height: 4vh;
+    width: 35vh;
+    position: absolute;
+    top: 63%;
+    left: 16%;
+    font-size: 1.20rem;
+
+}
+
+.serlogo img{
+    position: absolute;
+    top: 68%;
+    left: 39%;
+}
+
+.serlogo p{
+    position: absolute;
+    top: 115%;
+    left: 36%;
+    font-size: 1.70rem;
+    color: #1D1C1C;
+}
+
+.serinput{
+    height: 60vh;
+    width: 60vh;
+    position: absolute;
+    top: 122%;
+    left: 18%;
+}
+
+.serinput-right{
+    height: 50vh;
+    width: 50vh;
+    position: absolute;
+    top: 123%;
+    left: 37%;
+}
+
+.serinput li{
+    list-style: none;
+    line-height: 10px;
+    margin-top: 21px;
+}
+
+.serinput-right .dinak{
+    width: 40vh;
+    height: 4vh;
+}
+
+.serinput-right .mob{
+    position: absolute;
+    top: 10%;
+    right: 19%;
+    width: 40vh;
+    height: 4vh;
+}
+
+.serinput-right .num{
+    position: absolute;
+    top: 20%;
+    right: 19%;
+    height: 4vh;
+    width: 40vh;
+}
+
+.serinput-right .type{
+    position: absolute;
+    top: 30%;
+    right: 19%;
+    height: 4vh;
+    width: 40vh;
+}
+
+.serinput-right .sercen{
+    position: absolute;
+    top: 40%;
+    right: 19%;
+    height: 4vh;
+    width: 40vh;
+}
+
+.serinput-right .serdate{
+    position: absolute;
+    top: 50%;
+    right: 19%;
+    height: 4vh;
+    width: 40vh;
+}
+
+.serinput-right .city{
+    position: absolute;
+    top: 60%;
+    right: 19%;
+    height: 4vh;
+    width: 40vh;
+}
+
+.leftbox-two{
+    position: absolute;
+    top: 163%;
+    left: 15%;
+    height: 8vh;
+    width: 44vh;
+}
+
+.serinput-right .eig{
+    position: absolute;
+    top: 76%;
+    left: 20%;
+}
+
+.radiobtn{
+    position: absolute;
+    top: 76.50%;
+    left: 15%;
+    height: 18vh;
+    width: 2vh;
+}
+
+.redtime{
+   position: absolute;
+    top:162%;
+    left: 42%;
+    height: 10vh;
+    width: 40vh;
+}
+
+.redtime li{
+    list-style: none;
+}
+
+.radiobtn-two{
+   position: absolute;
+    top:162.60%;
+    left: 57%;
+    height: 10vh;
+    width: 2vh;
+}
+
+.radiobtn .cont{
+    height: 4vh;
+    width: 36vh;
+}
+
+.redtime-two{
+   position: absolute;
+    top:162.20%;
+    left: 58.40%;
+    height: 10vh;
+    width: 40vh;
+}
+
+.redtime-two li{
+    list-style: none;
+}
+.mobi{
+   position: absolute;
+    top:178%;
+    left: 17%; 
+}
+
+.submi{
+    position: absolute;
+    top:110%;
+    left: 36%;
+    height: 4vh;
+    width: 16vh; 
+}
+
+.reset{
+    position: absolute;
+    top:110%;
+    left: 1000%;
+    height: 4vh;
+    width: 16vh; 
+}
+
+/*** about boxv ***/
+.aboutbox{
+    height: 150vh;
+    width: 159vh;
+    margin-top: 50px;
+    margin-left: 27vh;
+    border-radius: 10px;
+    background-color: #E8E8E8;
+}
+
+.aboutbox .aboutp{
+    height: 12vh;
+    width: 144vh;
+    background-color: #1D1C1C;
+    position: absolute;
+    top: 45%;
+    left: 16%;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    
+}
+
+.aboutp p{
+    color: #E8E8E8;
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+    left: 65%;
+}
+
+.abouts{
+    height: 4vh;
+    width: 35vh;
+    position: absolute;
+    top: 63%;
+    left: 16%;
+    font-size: 1.20rem;
+}
+
+.imagbox{
+    height: 50vh;
+    width: 75vh;
+    background-color: #CAC6C6;
+}
+
+.imagbox img{
+   margin-top: 20px;
+   margin-left: 14px;
+   border-radius: 5px;
+}
+
+.rigbox{
+    float: right;
+    height: 80vh;
+    width: 66vh;
+    position: absolute;
+    top:  120%;
+    left: 220%;
+}
+
+.rigbox .autho{
+    max-width: 100v;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.10vh;
+}
+
+.rigbox .shro{
+    max-width: 100vh;
+    margin-top: 3vh;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.30vh;
+}
+
+.rigbox .with{
+    max-width: 100vh;
+    margin-top: 3vh;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.30vh;
+}
+
+.strong{
+    height: 50vh;
+    width: 140vh;
+    margin-top: 20px;
+}
+
+.deve{
+    max-width: 150vh;
+    margin-top: 3vh;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.30vh;
+}
+
+.as{
+    max-width: 120vh;
+    margin-top: 3vh;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.30vh;
+}
+
+.we{
+    max-width: 140vh;
+    margin-top: 3vh;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.30vh;
+}
+
+.strong .spe{
+    margin-top: 3vh;
+    font-size: 2rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.pro{
+    max-width: 140vh;
+    margin-top: 3vh;
+    color: #454547;
+    font-size: 1.1rem;
+    line-height: 3.30vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}

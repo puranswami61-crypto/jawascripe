@@ -1,0 +1,928 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    min-height: 100vh;
+    width: 100%;  
+    display: flex;
+    
+}
+
+.navbar{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    height: 70px;
+    width: 100%;
+    align-items: center;
+    position: fixed;
+    background-color: #112331;
+    padding-left: 150px;
+    
+}
+
+.logo{
+    font-size: 3rem;
+    color: white;
+    margin-left: -400px;
+    padding-bottom: 10px;
+    padding-right: 100px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.navbar li{
+    list-style: none;
+}
+
+.navbar li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+
+}
+
+.navbar li :hover {
+    cursor: pointer;
+    background: linear-gradient(white, red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.leftbox, .rightbox{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.leftbox{
+    width: 100%;
+    background-color: #112331;
+    padding: 46px;
+    height: 560px;
+}
+
+.rightbox{
+    width: 100%;
+    background-color: #112331;
+    padding: 46px;
+    height: 560px;
+}
+.icon .fa-brands {
+    color: white;
+    font-size: 30px;
+}
+
+.icon .fa-brands:hover {
+    cursor: pointer;
+    background: linear-gradient(white, blue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.icon{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    margin-left: 50px;
+}
+
+.name{
+    font-size: 26px;
+    color: white;
+}
+span{
+    color: aquamarine;
+}
+h1{
+    font-size: 70px;
+    color: aqua;
+}
+
+.datels{
+    max-width: 500px;
+    line-height: 25px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    color: white;
+}
+
+.btn-box button{
+    border: 2px solid #5DB9EE;
+    font-size: 15px;
+    padding: .8rem 1.5rem;
+    border-radius: 8px;
+    transition: 5s ease;
+}
+
+.first-btn{
+    background-color: #5DB9EE;
+}
+
+.second-btn{
+    background-color: transparent;
+    color: #5DB9EE;margin-left: 40px;
+}
+.first-btn:hover{
+    background-color: transparent;
+    color: #5DB9EE;
+}
+
+.second-btn:hover{
+    background-color: #5DB9EE;
+    color: black;
+}
+
+.image .circle{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 55%;
+    left: 850%;
+    overflow: hidden;
+    transform: translate(-50%, -50%);
+}
+.image .circle-second{
+    aspect-ratio: 1;
+    position: absolute;
+    overflow: hidden;
+    border-radius: 50%;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    box-shadow: 
+    0 0 2rem  blue,
+    inset  0 0 1rem ,
+     0 0 1rem blue,
+      0 0 3rem  white;
+}
+
+.circle-second{
+     background-color: white;
+    width: 250px; 
+    overflow: hidden;
+    box-shadow: 
+    0 0 2rem  blue,
+    inset  0 0 1rem ,
+     0 0 1rem blue,
+      0 0 3rem  white;
+}
+.image .circle-img{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    overflow:hidden ;
+    transform: translate(-50%, -50%);
+}
+
+.circle-img{
+    width: 250px; 
+    overflow: hidden;
+}
+
+/**about box**/
+.about{
+    background-color: #323946;
+    height: 100vh;
+    width: 100%;
+}
+
+.about-image{
+    height: 250px;
+    width: 250px;
+    position: absolute;
+    top: 140%;
+    left: 14%;
+    border-radius: 50%;
+    
+}
+
+
+.circle-img{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+     box-shadow: 
+    0 0 2rem  blue,
+    inset  0 0 1rem ,
+     0 0 1rem blue,
+      0 0 3rem  white;   
+           
+}
+
+
+/** about file two **/
+
+.aboutsecond-image{
+    height: 0px;
+    width: 50px;
+    position: absolute;
+    top: 60%;
+    left: 22%;
+    border-radius: 50%;
+    
+}
+
+
+.aboutcircle-img{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: -50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+     box-shadow: 
+    0 0 2rem blue,
+    inset  0 0 1rem ,
+     0 0 2rem blue,
+      0 0 3rem  white;   
+/*** about box second end**/
+       
+}
+.about-rightbox{
+float: right;
+width: 60%;
+margin-top: 200px;
+}   
+.me{
+    font-size: 4rem;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.sp{
+    font-size: 4rem;
+    color: aqua;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.dev{
+    color: white;
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.about-datels{
+    max-width: 650px;
+    line-height: 25px;
+    margin-top: 60px;
+    margin-top: 10px;
+    color: white;
+    font-family: cursive;
+}
+.about-bt{
+    height: 20px;
+    width: 100px;
+    margin-top: 30px;
+    border: 2px solid #5DB9EE;
+    font-size: 15px;
+    padding: .8rem 1.5rem;
+    border-radius: 8px;
+    transition: 5s ease;
+}
+
+.btn{
+    margin-top: 30px;
+    background-color: #5DB9EE;
+    height: 40px;
+    width: 100px;
+    border-radius: 15px;
+}
+
+/**service box **/
+.service{
+    height: 115vh;
+    width: 100%;
+    background-color: #112331;
+}
+
+.hading{
+    display: flex;
+    margin-left: 580px;
+    padding-top: 150px;
+    font-size: 3rem;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.ap{
+    font-size: 3rem;
+    color: aqua;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.service-section{
+    height: 480px;
+    width: 100%;
+    display: grid;
+   grid-template-columns: repeat(3, 1fr);   /* 1 line me 3 card */;
+
+}
+.servicebox-one{
+    height: 375px;
+    width: 330px;
+    background-color: #323946;
+    border-radius: 20px;
+    margin-top: 50px;
+    margin-left: 185px;
+}
+
+.servicebox-two{
+    height: 375px;
+    width: 320px;
+    background-color: #323946;
+    border-radius: 20px;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.servicebox-three{
+    height: 375px;
+    width: 320px;
+    background-color: #323946;
+    border-radius: 20px;
+    margin-top: 50px;
+    margin-right: 185px;
+}
+
+
+.servicebox-one .fa-solid{
+    position: absolute;
+    left: 22%;
+    top: 245%;
+    font-size: 3rem;
+    color: aqua;
+}
+
+.servicebox-two .fa-regular{ 
+    position: absolute;
+    left: 48%;
+    top: 245%;
+    font-size: 3rem;
+    color: aqua;
+
+}
+
+.servicebox-three .fa-solid {
+    position: absolute;
+    left: 72%;
+    top: 245%;
+    font-size: 3rem;
+    color: aqua; 
+}
+
+/** service box two **/
+.boxone .fa-solid{
+    position: absolute;
+    left: 22%;
+    top: 46%;
+    font-size: 3rem;
+    color: aqua;
+}
+
+.boxtwo .fa-regular{ 
+    position: absolute;
+    left: 48%;
+    top: 46%;
+    font-size: 3rem;
+    color: aqua;
+
+}
+
+.boxthree .fa-solid {
+    position: absolute;
+    left: 72%;
+    top: 46%;
+    font-size: 3rem;
+    color: aqua; 
+}
+
+/** sercice box two end **/
+
+.deve{
+    margin-top: 100px;
+    margin-left: 30px;
+    font-size: 1.90rem;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.pa{
+    max-width: 250px;
+    line-height: 24px;
+    margin-top: 10px;
+    margin-left: 50px;
+    color: white;
+    font-size: 1.30rem;
+}
+.con{
+    max-width: 300px;
+    line-height: 24px;
+    margin-left: 20px;
+    color: white;
+    font-size: 1.25rem;
+}
+
+.dol{
+    max-width: 280px;
+    line-height: 24px;
+    color: white;
+    font-size: 1.21rem;
+    margin-left: 45px;
+    padding-right: 29px;
+}
+
+.nob{
+    max-width: 280px;
+    line-height: 24px;
+    color: white;
+    font-size: 1.21rem;
+    margin-left: 45px;
+    padding-right: 29px;
+}
+
+.vol{
+    max-width: 280px;
+    line-height: 24px;
+    color: white;
+    font-size: 1.21rem;
+    margin-left: 90px;
+    padding-right: 29px;
+}
+
+.service-btn{
+    margin-top: 30px;
+    margin-left: 100px;
+    background-color: #5DB9EE;
+    color: black;
+    height: 50px;
+    width: 120px;
+    border-radius: 15px;
+    font-size: 1.30rem;
+}
+
+.service-btn a{
+    text-decoration: none;
+}
+
+
+.service .servicebox-one:hover{
+    cursor: pointer;
+    border: 3px solid aqua;
+    transition: .2s ease;
+     background: linear-gradient(#112331, #112331, aqua);
+     
+    
+}
+
+.service .servicebox-two:hover{
+    cursor: pointer;
+    border: 3px solid aqua;
+    background: linear-gradient(#112331, #112331, aqua);
+     transition: .10s ease;
+    background-color: #323946;
+    
+}
+
+.service .servicebox-three:hover{
+    cursor: pointer;
+    border: 3px solid aqua;
+    background: linear-gradient( #112331, #112331, aqua);
+     transition: .2s ease;
+    background-color: #323946;
+}
+
+/**project box**/
+
+.project{
+  height: 120vh;
+  width: 100%;
+  background-color: #323946;
+}
+
+.late{
+    display: flex;
+    margin-left: 590px;
+    padding-top: 150px;
+    font-size: 3rem;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.pro{
+    font-size: 3rem;
+    margin-left: 15px;
+    color: aqua;
+}
+
+.project-container{
+    width: 100%;
+    height: 80vh;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #323946;
+    gap: 25px;
+    justify-content: space-evenly;
+}
+.projectbox-one{
+    height: 218px;
+    width: 320px;
+    margin-left: 200px;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--bg-color);
+    display: flex;
+    overflow: hidden;
+}
+
+.projectbox-one{
+    position: relative;
+    overflow: hidden;
+}
+
+.image{
+    width: 320px;
+    display: block;
+}
+
+.portfolio-layer{
+    position: absolute;
+    left: 0;
+    bottom: -100%;   /* pehle hide */
+    width: 320px;
+    height: 100%;
+     background: linear-gradient( black, aqua);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s ease;
+    overflow: hidden;
+}
+
+.projectbox-one:hover .portfolio-layer{
+    bottom: 0;   /* hover pe upar aa jaye */
+}
+
+.portfolio-layer h4{
+    font-size: 2rem;
+    color: aqua;
+    margin-top: -70px;
+}
+
+.projectbox-two{
+    height: 218px;
+    width: 320px;
+    border-radius: 2rem;
+    display: flex;
+    overflow: hidden;
+}
+
+.projectbox-two{
+    position: relative;
+    overflow: hidden;
+}
+
+.image{
+    width: 320px;
+    display: block;
+}
+
+.portfolio-layer{
+    position: absolute;
+    left: 0;
+    bottom: -100%;   /* pehle hide */
+    width: 320px;
+    height: 100%;
+     background: linear-gradient( black, aqua);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.projectbox-two:hover .portfolio-layer{
+    bottom: 0;   /* hover pe upar aa jaye */
+}
+
+.projectbox-three{
+    height: 218px;
+    width: 320px;
+    margin-right: 200px;
+    border-radius: 2rem;
+    overflow: hidden;
+    display: flex;
+}
+ 
+.projectbox-three{
+    position: relative;
+    overflow: hidden;
+}
+
+.image{
+    width: 320px;
+    display: block;
+}
+
+.portfolio-layer{
+    position: absolute;
+    left: 0;
+    bottom: -100%;   /* pehle hide */
+    width: 320px;
+    height: 100%;
+     background: linear-gradient( black, aqua);
+    color: white;
+    font-size: 1.50rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.projectbox-three:hover .portfolio-layer{
+    bottom: 0;   /* hover pe upar aa jaye */
+}
+
+
+
+.projectbox-for{
+    height: 218px;
+    width: 320px;
+    margin-left: 200px;
+    display: flex;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--bg-color);
+    overflow: hidden ;
+}
+
+.projectbox-for{
+    position: relative;
+    overflow: hidden;
+}
+
+.image{
+    width: 320px;
+    display: block;
+}
+
+.portfolio-layer{
+    position: absolute;
+    left: 0;
+    bottom: -100%;   /* pehle hide */
+    width: 320px;
+    height: 100%;
+     background: linear-gradient( black, aqua);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.projectbox-for:hover .portfolio-layer{
+    bottom: 0;   /* hover pe upar aa jaye */
+}
+
+
+.projectbox-five{
+    height: 218px;
+    width: 320px;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--bg-color);
+    overflow: hidden;
+    display: flex;
+    background-color: white;
+}
+
+.projectbox-five{
+    position: relative;
+    overflow: hidden;
+}
+
+.image{
+    width: 320px;
+    display: block;
+}
+
+.portfolio-layer{
+    position: absolute;
+    left: 0;
+    bottom: -100%;   /* pehle hide */
+    width: 320px;
+    height: 100%;
+     background: linear-gradient( black, aqua);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.projectbox-five:hover .portfolio-layer{
+    bottom: 0;   /* hover pe upar aa jaye */
+}
+
+.projectbox-six{
+    height: 218px;
+    width: 320px;;
+    border-radius: 2rem;
+    overflow: hidden;
+    display: flex;
+    background-color: white;
+}
+
+.projectbox-six{
+    position: relative;
+    overflow: hidden;
+}
+
+.image{
+    width: 320px;
+    display: block;
+}
+
+.portfolio-layer{
+    position: absolute;
+    left: 0;
+    bottom: -100%;   /* pehle hide */
+    width: 320px;
+    height: 100%;
+     background: linear-gradient( black, aqua);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.projectbox-six:hover .portfolio-layer{
+    bottom: 0;   /* hover pe upar aa jaye */
+}
+
+
+/**contact box**/
+.contact{
+    height: 130vh;
+    width: 100%;
+    background-color: #112331;
+}
+
+.contact-box{
+    height: 30vh;
+    width: 0vh;
+    display: grid;
+    gap: 20px;
+    background-color: red;
+    margin-left: 325px;
+     grid-template-columns: repeat(2, 1fr);   /* 1 line me 2 input */;
+}
+
+.inp{
+    height: 9vh;
+    width: 56vh;;
+    border-radius: 10px;
+    border-style: none;
+    font-size: 20px;
+    padding-left: 10px;
+    margin-left: px;
+    margin-top: 40px;
+    background-color: #323946;
+    color: white;
+}
+
+.put{
+    height: 9vh;
+    width: 56vh;
+    border-radius: 10px;
+    font-size: 20px;
+    padding-left: 10px;
+    border-style: none;
+    background-color: #323946;
+    color: white;
+    margin-left: -390px;
+    margin-top: 40px;
+}
+
+.mob{
+    height: 9vh;
+    width: 56vh;
+    border-radius: 10px;
+    font-size: 20px;
+    padding-left: 10px;
+    margin-left: px;
+    border-style: none;
+    background-color: #323946;
+    color: white;
+
+}
+
+.sub{
+    height: 9vh;
+    width: 56vh;
+    border-radius: 10px;
+    font-size: 20px;
+    padding-left: 10px;
+    border-style: none;
+    background-color: #323946;
+    color: white;
+    margin-left: -390px;
+}
+
+.message{
+    height: 45vh;
+    width: 117vh;
+    margin-left: px;
+    border-radius: 10px;    
+    border-style: none;
+    font-size: 20px;
+    background-color: #323946;
+    color: white;
+    padding-left: 10px;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+
+.send{
+    height: 50px;
+    width: 200px;
+    position: absolute;
+    top: 548%;
+    left: 41%;
+    font-size: 1.30rem;
+    border-radius: 30px;
+    background-color: aqua;
+}
+
+
+
+/**message btn two **/
+  .sen{
+    height: 50px;
+    width: 200px;
+    position: absolute;
+    top: 112%;
+    left: 41%;
+    font-size: 1.30rem;
+    border-radius: 30px;
+    background-color: aqua;
+}
+
+.sen a{
+    text-decoration: none;
+
+}
+
+
+/**footar box **/
+
+.footar{
+    height: 12vh;
+    width: 100%;
+    background-color: #323946;
+}
+
+.copy{
+    font-size: 1.20rem;
+    color: white;
+    padding-top: 30px;
+    margin-left: 100px;
+}
+
+.fa-whiteboard {
+    color: white;
+    size: 50px;
+}
+
+.fa-solid{
+    font-size: 20px;
+    margin-left: 10px;
+    color: black;
+
+}
+
+.arro{
+    height: 32px;
+    width: 45px;
+    border-radius: 10px;
+    background-color: aqua;
+    margin-top: -35px;
+    padding-top: 12px;
+    float: right;
+    margin-right: 20px;
+}
